@@ -1,5 +1,4 @@
-# 💫 About Me:
-Hi there, I'm Sanjay!<br><br>I am a Full-Stack & Data Infrastructure Engineer based in St. John's, NL. <br>I specialize in building robust cloud data pipelines, integrating intelligent <br>AI workflows, and crafting responsive user interfaces. With a background <br>in Computer Science and a Minor in Business Administration, I build <br>software that scales reliably and solves real-world business problems.
+Hi there, I'm Sanjay!<br><br>I am a Full-Stack & Data Infrastructure Engineer based in St. John's, NL. I specialize in building robust cloud data pipelines, integrating intelligent AI workflows, and crafting responsive user interfaces. With a background in Computer Science and a Minor in Business Administration, I build software that scales reliably and solves real-world business problems.
 
 
 ## 🌐 Socials:
